@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Topo Cafeteria, Padaria e Confeitaria | São João del Rei</title>
+<meta name="description" content="Tortas, bolos, pães e sobremesas da Topo, em São João del Rei. Veja a vitrine e peça pelo WhatsApp.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--carvao:#1c1512;--carvao2:#2a201b;--mostarda:#e9b23c;--laranja:#e0541f;--rosa:#c9a7a2;--creme:#fbf3e4;--tinta:#2b1d16;--m:20px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth}
+body{font-family:'Literata',Georgia,serif;font-size:17px;line-height:1.55;color:var(--tinta);background:var(--creme);padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.t{font-family:'Anton',Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:1;letter-spacing:.005em}
+.rot{font-family:'Literata',serif;font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+.w{padding:72px var(--m)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;background:var(--mostarda);color:var(--carvao);font-family:'Anton',sans-serif;text-transform:uppercase;letter-spacing:.04em;font-size:18px;text-decoration:none;border:0;border-radius:4px;cursor:pointer}
+.btn.l{background:var(--laranja);color:#fff}
+.btn.o{background:transparent;color:var(--creme);box-shadow:inset 0 0 0 2px var(--creme)}
+.pic{aspect-ratio:var(--r,4/5);overflow:hidden;background:var(--carvao2)}
+.pic img{width:100%;height:100%;object-fit:cover}
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:var(--carvao);color:var(--creme);display:flex;align-items:center;justify-content:space-between;padding:10px var(--m);min-height:60px}
+.nav .logo{font-size:28px;letter-spacing:.08em;color:var(--mostarda);text-decoration:none}
+.nav .btn{min-height:42px;padding:0 18px;font-size:15px}
+/* hero */
+.hero{background:var(--carvao);color:var(--creme)}
+.hero .pic{--r:4/5;max-height:78svh;width:100%}
+.hero .pic img{object-position:50% 72%}
+.hero .tx{padding:40px var(--m) 56px}
+.hero h1{font-size:clamp(46px,14vw,92px);margin:14px 0 18px}
+.hero h1 em{font-style:normal;color:var(--mostarda)}
+.hero p{max-width:34ch;color:#eadfcc}
+.hero .bt{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.nota{background:var(--mostarda);color:var(--carvao);display:flex;flex-wrap:wrap;justify-content:center;gap:6px 28px;padding:18px var(--m);text-align:center}
+.nota b{font-family:'Anton';font-weight:400;font-size:26px;letter-spacing:.03em}
+/* vitrine */
+.vit{background:var(--creme)}
+.vit h2,.casa h2,.gal h2,.dep h2,.ped h2,.duv h2,.hor h2,.sal h2{font-size:clamp(40px,11vw,72px)}
+.vit .sub{margin:14px 0 36px;max-width:40ch}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px}
+.card{min-width:0;display:flex;flex-direction:column}
+.card .pic{--r:4/5}
+.card.g{grid-column:1/-1}.card.g .pic{--r:5/4}
+.card h3{font-size:28px;margin:14px 0 6px;color:var(--tinta)}
+.card p{font-size:15px;line-height:1.45;flex:1}
+.card .btn{margin-top:12px;min-height:46px;font-size:16px;padding:0 18px;align-self:flex-start}
+/* frase */
+.frase{background:var(--laranja);color:#fff;padding:84px var(--m);text-align:left}
+.frase p{font-family:'Anton';text-transform:uppercase;font-size:clamp(34px,9.5vw,76px);line-height:1.04;max-width:18ch}
+/* salgados */
+.sal{background:var(--carvao);color:var(--creme)}
+.sal .pic{--r:4/5;margin-top:32px}
+.sal h2 em{font-style:normal;color:var(--mostarda)}
+.sal ul{list-style:none;padding:0;margin:26px 0 0;border-top:1px solid #5a4a40}
+.sal li{padding:16px 0;border-bottom:1px solid #5a4a40;display:flex;justify-content:space-between;gap:14px}
+.sal li span{color:var(--mostarda);font-family:'Anton';font-size:15px;letter-spacing:.05em;text-transform:uppercase;white-space:nowrap}
+.sal .fn{font-size:14px;color:#b9a994;margin-top:16px}
+/* casa */
+.casa{background:var(--rosa);color:var(--carvao)}
+.casa .pic{--r:4/5;margin-top:32px}
+.casa p{margin-top:16px;max-width:42ch}
+/* galeria */
+.gal{background:var(--creme)}
+.gg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:28px}
+.gg .pic{--r:3/4}.gg .pic.w2{grid-column:1/-1;--r:4/3}
+/* depoimentos */
+.dep{background:var(--carvao2);color:var(--creme)}
+.dep blockquote{margin-top:28px;padding:26px 22px;background:var(--carvao);border-left:6px solid var(--mostarda)}
+.dep blockquote p{font-size:19px;font-style:italic}
+.dep cite{display:block;margin-top:14px;font-style:normal;color:var(--mostarda)}
+/* pedido */
+.ped{background:var(--mostarda);color:var(--carvao)}
+.ped form{margin-top:28px;background:var(--creme);padding:24px 20px;border-radius:6px}
+.ped fieldset{border:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;min-width:0}
+.ped legend{font-family:'Anton';text-transform:uppercase;font-size:24px;margin-bottom:14px}
+.ped label:has(input[type=checkbox]){display:flex;align-items:center;padding:10px 14px;background:#fff;box-shadow:inset 0 0 0 2px #d9c9ae;border-radius:4px;font-size:16px}
+.ped label:has(input[type=checkbox]:checked){background:var(--carvao);color:var(--mostarda);box-shadow:none}
+.ped label:has(:focus-visible){outline:3px solid var(--laranja);outline-offset:2px}
+.ped form>label{display:block;margin:20px 0 8px;font-weight:600}
+.ped input[type=text]{padding:0 14px;border:2px solid #d9c9ae;border-radius:4px;background:#fff;font:inherit}
+.ped [data-msg]{margin:18px 0;padding:14px;background:#f2e6cf;font-size:15px;border-radius:4px}
+.ped .btn{width:100%;background:var(--laranja);color:#fff}
+/* dúvidas */
+.duv{background:var(--creme)}
+.duv details{border-bottom:2px solid var(--carvao)}
+.duv details:first-of-type{margin-top:28px;border-top:2px solid var(--carvao)}
+.duv summary{font-weight:600;padding:10px 0}
+.duv details p{padding:0 0 18px;max-width:50ch}
+/* horario */
+.hor{background:var(--carvao);color:var(--creme)}
+.hor dl{margin:28px 0;display:grid;grid-template-columns:auto 1fr;gap:10px 20px}
+.hor dt{color:var(--mostarda);font-family:'Anton';text-transform:uppercase;letter-spacing:.04em}
+.hor address{font-style:normal;margin:6px 0 26px}
+.hor .bt{display:flex;flex-wrap:wrap;gap:12px}
+footer{background:#120d0b;color:#b9a994;padding:28px var(--m) 100px;font-size:14px}
+/* fixo */
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:30;transform:translateY(190%);transition:transform .35s cubic-bezier(.23,1,.32,1)}
+.fixo.v{transform:none}
+.fixo .btn{width:100%;background:var(--laranja);color:#fff;box-shadow:0 8px 24px #0006}
+@media(min-width:900px){
+ :root{--m:max(40px,calc((100vw - 1200px)/2))}
+ .w{padding:110px var(--m)}
+ .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:calc(100svh - 60px);max-height:900px}
+ .hero .pic{order:2;max-height:none;height:100%;aspect-ratio:auto}
+ .hero .tx{display:flex;flex-direction:column;justify-content:center;padding:60px 40px 60px var(--m)}
+ .cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 24px}
+ .card.g{grid-column:auto}.card.g .pic{--r:4/5}
+ .sal .in,.casa .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:60px;align-items:center}
+ .sal .pic,.casa .pic{margin-top:0}
+ .gg{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .gg .pic.w2{grid-column:span 2}
+ .dep .ds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+ .ped form{max-width:760px}
+ .fixo{display:none}
+}
+</style></head><body>
+<header class="nav"><a class="logo t" href="#topo">Topo</a><a class="btn" data-btn data-botao-topo href="https://wa.me/5532999872163?text=Oi%2C%20Topo%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir</a></header>
+<main id="topo">
+<section class="hero">
+ <div class="pic"><img src="img/topo.jpg" alt="Fatia de bolo recheado com cereja e chocolate na Topo" width="1100" height="1467" fetchpriority="high"></div>
+ <div class="tx">
+  <p class="rot" data-abre="0" style="color:var(--mostarda)">Cafeteria · Padaria · Confeitaria</p>
+  <h1 class="t" data-abre="1">Do café da manhã <em>ao bolo</em> da noite</h1>
+  <p data-abre="2">Tortas, bolos, pães e sobremesas na vitrine da Topo, em São João del Rei. Aberto todos os dias, das 6h às 21h.</p>
+  <div class="bt" data-cta-topo data-abre="3"><a class="btn" data-btn href="#pedido">Montar meu pedido</a><a class="btn o" data-btn href="#vitrine">Ver a vitrine</a></div>
+ </div>
+</section>
+<div class="nota"><span><b>4,6</b> nota no Google</span><span><b>166</b> avaliações</span><span><b>6h–21h</b> todos os dias</span></div>
+
+<section class="w vit" id="vitrine">
+ <p class="rot" style="color:var(--laranja)">A vitrine</p>
+ <h2 class="t">O que tem no balcão</h2>
+ <p class="sub">Toque em pedir e a mensagem já vai pronta para o WhatsApp da Topo. Valores e disponibilidade do dia vocês combinam na conversa.</p>
+ <div class="cards">
+  <article class="card g"><div data-entra="foto"><div class="pic"><img src="img/bolo-cereja.jpg" alt="Bolo recheado com cereja" width="1100" height="1000" loading="lazy"></div></div><h3 class="t">Bolo recheado</h3><p>Para comemorar qualquer coisa, até uma terça-feira comum.</p><a class="btn" data-btn href="https://wa.me/5532999872163?text=Oi%2C%20Topo%21%20Vim%20pelo%20site%20e%20quero%20saber%20do%20bolo%20recheado." target="_blank" rel="noopener">Pedir</a></article>
+  <article class="card"><div data-entra="foto"><div class="pic"><img src="img/torta.jpg" alt="Tortinha de frutas vermelhas" width="1200" height="660" loading="lazy" style="object-position:50% 50%"></div></div><h3 class="t">Tortinha</h3><p>Boa para o café da tarde ou para fechar o almoço.</p><a class="btn" data-btn href="https://wa.me/5532999872163?text=Oi%2C%20Topo%21%20Vim%20pelo%20site%20e%20quero%20saber%20das%20tortinhas." target="_blank" rel="noopener">Pedir</a></article>
+  <article class="card"><div data-entra="foto"><div class="pic"><img src="img/bolo-camadas.jpg" alt="Fatia de bolo de camadas" width="1050" height="1090" loading="lazy"></div></div><h3 class="t">Bolo em fatia</h3><p>Uma fatia para acompanhar o café, sem precisar levar o bolo inteiro.</p><a class="btn" data-btn href="https://wa.me/5532999872163?text=Oi%2C%20Topo%21%20Vim%20pelo%20site%20e%20quero%20saber%20dos%20bolos%20em%20fatia." target="_blank" rel="noopener">Pedir</a></article>
+  <article class="card"><div data-entra="foto"><div class="pic"><img src="img/sobremesa.jpg" alt="Sobremesa com morangos" width="1200" height="740" loading="lazy" style="object-position:30% 50%"></div></div><h3 class="t">Sobremesa com morango</h3><p>Para dividir na mesa. Ou não.</p><a class="btn" data-btn href="https://wa.me/5532999872163?text=Oi%2C%20Topo%21%20Vim%20pelo%20site%20e%20quero%20saber%20das%20sobremesas." target="_blank" rel="noopener">Pedir</a></article>
+  <article class="card"><div data-entra="foto"><div class="pic"><img src="img/paes.jpg" alt="Roscas e pães na vitrine" width="1200" height="1114" loading="lazy"></div></div><h3 class="t">Pães e roscas</h3><p>Da vitrine para a mesa do café lá de casa.</p><a class="btn" data-btn href="https://wa.me/5532999872163?text=Oi%2C%20Topo%21%20Vim%20pelo%20site%20e%20quero%20saber%20dos%20p%C3%A3es." target="_blank" rel="noopener">Pedir</a></article>
+ </div>
+</section>
+
+<section class="frase"><p data-palavras>Café quente, vitrine cheia e a gente sempre de portas abertas.</p></section>
+
+<section class="w sal"><div class="in"><div>
+ <p class="rot" style="color:var(--mostarda)">Salgados e fim de semana</p>
+ <h2 class="t">O que o pessoal <em>indica</em></h2>
+ <p style="margin-top:16px;max-width:40ch">Quem já passou por lá deixou recomendação no Google. Pergunte no WhatsApp o que está saindo hoje.</p>
+ <ul>
+  <li>Esfira aberta de queijo <span>Indicação</span></li>
+  <li>Kibe de forma <span>Indicação</span></li>
+  <li>Quiche de alho-poró <span>Indicação</span></li>
+  <li>Café colonial nos fins de semana <span>Sáb e dom</span></li>
+ </ul>
+ <p class="fn">Segundo avaliações de clientes no Google.</p>
+ <a class="btn" data-btn style="margin-top:26px" href="https://wa.me/5532999872163?text=Oi%2C%20Topo%21%20Vim%20pelo%20site%20e%20quero%20saber%20dos%20salgados%20e%20do%20caf%C3%A9%20colonial." target="_blank" rel="noopener">Perguntar no WhatsApp</a>
+ </div><div data-entra="foto"><div class="pic"><img src="img/paes-inteira.jpg" alt="Roscas e pães na vitrine da Topo" width="1100" height="1956" loading="lazy" style="object-position:50% 40%"></div></div></div></section>
+
+<section class="w casa"><div class="in"><div>
+ <p class="rot">A casa</p>
+ <h2 class="t">Cafeteria, padaria e confeitaria no mesmo lugar</h2>
+ <p>Entra pelo pão da manhã, fica pelo café. Na Topo tem balcão com doces e salgados, geladeira de bebidas e mesas para sentar.</p>
+ <p>Fica na Rua Tomé Portes del Rei, 185, no bairro Matozinhos.</p>
+ <a class="btn l" data-btn style="margin-top:26px" href="https://maps.google.com/?cid=1589696818692924178" target="_blank" rel="noopener">Ver no mapa</a>
+ </div><div data-entra="foto"><div class="pic"><img src="img/loja.jpg" alt="Interior da Topo com balcão e geladeiras" width="1100" height="1464" loading="lazy"></div></div></div></section>
+
+<section class="w gal">
+ <p class="rot" style="color:var(--laranja)">Por dentro</p>
+ <h2 class="t">Um pedaço da Topo</h2>
+ <div class="gg">
+  <div class="pic w2"><img src="img/salao.jpg" alt="Salão da Topo com pendentes e espelhos" width="1100" height="1467" loading="lazy" style="object-position:50% 40%"></div>
+  <div class="pic"><img src="img/balcao.jpg" alt="Tortinha no balcão, com o letreiro da Topo ao fundo" width="1100" height="1467" loading="lazy"></div>
+  <div class="pic"><img src="img/vitrine.jpg" alt="Bolo de camadas na vitrine" width="1100" height="1467" loading="lazy"></div>
+  <div class="pic w2"><img src="img/topo.jpg" alt="Bolo recheado com cereja" width="1100" height="1467" loading="lazy" style="object-position:50% 80%"></div>
+ </div>
+</section>
+
+<section class="w dep">
+ <p class="rot" style="color:var(--mostarda)">Quem já foi</p>
+ <h2 class="t">Quem deu 5 estrelas</h2>
+ <div class="ds">
+ <blockquote data-entra="sobe"><p>“Adoro essa padaria, os doces são uma delícia! Tem café da manhã colonial nos finais de semana, e os salgados são muito gostosos também, indico a esfira aberta de queijo”</p><cite>Raquel, no Google</cite></blockquote>
+ <blockquote data-entra="sobe"><p>“Ótima padaria, experimentei um Kibe de forma muito bom, também o Quiche de Alho Poró e a Esfiha são maravilhosos, nos finais de semana há um café colonial sensacional.”</p><cite>Artur A., no Google</cite></blockquote>
+ </div>
+</section>
+
+<section class="w ped" id="pedido">
+ <p class="rot">Pedido pelo WhatsApp</p>
+ <h2 class="t">Monte o seu pedido</h2>
+ <form data-pedido="5532999872163" data-oi="Oi, Topo! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+  <fieldset><legend>O que vai hoje?</legend>
+   <label><input type="checkbox" value="bolo recheado" checked>Bolo recheado</label>
+   <label><input type="checkbox" value="tortinhas">Tortinhas</label>
+   <label><input type="checkbox" value="bolo em fatia">Bolo em fatia</label>
+   <label><input type="checkbox" value="sobremesa com morango">Sobremesa</label>
+   <label><input type="checkbox" value="pães e roscas">Pães e roscas</label>
+   <label><input type="checkbox" value="salgados">Salgados</label>
+  </fieldset>
+  <label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+  <p data-msg aria-live="polite">Oi, Topo! Vim pelo site e quero fazer um pedido.</p>
+  <a class="btn" data-btn data-envia href="https://wa.me/5532999872163" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+ </form>
+</section>
+
+<section class="w duv">
+ <p class="rot" style="color:var(--laranja)">Dúvidas</p>
+ <h2 class="t">Antes de pedir</h2>
+ <details><summary>Como faço o pedido?</summary><p>Escolha o que quer no formulário acima e envie. A mensagem chega pronta no WhatsApp da Topo.</p></details>
+ <details><summary>Quanto custa?</summary><p>Os valores a Topo passa na conversa, porque variam com o item e o tamanho.</p></details>
+ <details><summary>Que horas abre?</summary><p>Todos os dias, das 6h às 21h.</p></details>
+ <details><summary>Tem café da manhã colonial?</summary><p>Clientes comentam no Google que sim, nos fins de semana. Confirme no WhatsApp o horário do dia.</p></details>
+ <details><summary>Entregam?</summary><p>Pergunte no WhatsApp.</p></details>
+ <details><summary>Dá para ir até aí?</summary><p>Dá. A Topo fica na Rua Tomé Portes del Rei, 185, Matozinhos, em São João del Rei.</p></details>
+</section>
+
+<section class="w hor">
+ <p class="rot" style="color:var(--mostarda)">Horário e endereço</p>
+ <h2 class="t">Passa aqui</h2>
+ <dl><dt>Segunda a domingo</dt><dd>6h às 21h</dd></dl>
+ <address>R. Tomé Portes del Rei, 185<br>Vila Santo Antonio (Matozinhos)<br>São João del Rei, MG, 36305-058</address>
+ <div class="bt"><a class="btn" data-btn href="https://maps.google.com/?cid=1589696818692924178" target="_blank" rel="noopener">Abrir no mapa</a><a class="btn o" data-btn href="https://www.instagram.com/padariatopo/" target="_blank" rel="noopener">@padariatopo</a><a class="btn l" data-btn href="https://wa.me/5532999872163?text=Oi%2C%20Topo%21%20Vim%20pelo%20site." target="_blank" rel="noopener">WhatsApp</a></div>
+</section>
+</main>
+<footer>Topo Cafeteria, Padaria e Confeitaria · São João del Rei, MG</footer>
+<div class="fixo" id="fixo"><a class="btn" data-btn href="#pedido">Montar meu pedido</a></div>
+<script>(function(){var f=document.getElementById('fixo');function s(){f.classList.toggle('v',scrollY>700)}addEventListener('scroll',s,{passive:true});s()})();</script>
+<script src="kit.js" defer></script>
+</body></html>
